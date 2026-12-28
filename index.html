@@ -47,6 +47,7 @@ footer{background:var(--deep);color:#fff}footer p{font-size:15px}footer p+p{marg
 .now{background:var(--wine);color:#fff}.now .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px 40px}.now b{display:block;font:700 24px/1.15 Outfit,sans-serif;margin-bottom:6px}.now .past{opacity:.75}
 .quick{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px}.quick b{display:block;font:700 32px/1.1 Outfit,sans-serif;margin-bottom:6px}
 .emp .opt{background:var(--sky)}@media(min-width:760px){.in .opts.emp{grid-template-columns:1fr 1fr}}
+.cmp{width:100%;max-width:760px;border-collapse:collapse;margin:18px 0 12px;font-variant-numeric:tabular-nums}.cmp th,.cmp td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--line)}.cmp tbody th{font-weight:400}.cmp td{font-weight:600}.cmp thead th{border-top:0;font-weight:600}
 .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}.opt{background:var(--bg);padding:24px;border-radius:6px}
 .big{font:700 clamp(34px,9vw,44px)/1.1 Outfit,sans-serif;margin:6px 0 12px;font-variant-numeric:tabular-nums}
 .ln{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.ln>:last-child{white-space:nowrap;flex:none}
@@ -148,8 +149,15 @@ input[type=search]{appearance:none;display:block;width:100%;max-width:520px;heig
 <p class="lead">A previsão mensal é de R$&nbsp;283.936,62, mais 5% de fundo de reserva (R$&nbsp;14.196,83).</p><div class="bars" id="bars"></div>
 <details class="todos"><summary>Ver todos os itens da previsão</summary><div id="itens"></div></details><div class="two" style="margin-top:44px"><div><h3>Segurança básica</h3><p class="big">10 × R$&nbsp;4.200,00</p><p>Pacote inicial de câmeras e controle de acesso. Total de R$&nbsp;42.000,00. A previsão mensal vai a R$&nbsp;302.333,45.</p></div>
 <div><h3>Segurança completa</h3><p class="big">12 × R$&nbsp;22.892,00</p><p>Mais câmeras, controle de acesso ampliado e proteção adicional. Total de R$&nbsp;274.704,00. A previsão mensal vai a R$&nbsp;321.025,45. Quem escolhe esta opção não paga a básica.</p></div></div>
+<div id="seguranca" style="margin-top:44px"><h3>O que muda da básica para a completa</h3>
+<p>A completa não soma R$&nbsp;22 mil à básica: ela entra no lugar dela. A diferença real é de <strong>R$&nbsp;18.692,00 por mês para o condomínio</strong>, ou de R$&nbsp;18,45 a R$&nbsp;25,07 por apartamento.</p>
+<table class="cmp"><thead><tr><th scope="col">Item</th><th scope="col">Básica</th><th scope="col">Completa</th></tr></thead><tbody><tr><th scope="row">Câmeras</th><td>16</td><td>75</td></tr><tr><th scope="row">Leitura facial na entrada</th><td>2 terminais</td><td>4 terminais</td></tr><tr><th scope="row">Leitura automática por etiqueta (RFID)</th><td>2 pontos</td><td>2 pontos</td></tr><tr><th scope="row">Cerca elétrica</th><td>Não consta</td><td>Em todo o perímetro</td></tr><tr><th scope="row">Parcela do condomínio</th><td>R$&nbsp;4.200,00</td><td>R$&nbsp;22.892,00</td></tr><tr><th scope="row">Número de parcelas</th><td>10</td><td>12</td></tr><tr><th scope="row">Custo total</th><td>R$&nbsp;42.000,00</td><td>R$&nbsp;274.704,00</td></tr></tbody></table>
+<p style="font-size:15px">Resumo da proposta da JF Security. O documento não informa o preço de cada item, então não dá para saber quanto da diferença vai para câmeras, cerca ou controle de acesso.</p></div>
 <div class="ask"><h3>Vale perguntar na assembleia</h3><ul>
 <li><strong>Qual é o posto de 24 horas que ficou fora da lista da equipe?</strong> O total da OMA inclui R$&nbsp;26.590,63 por mês a mais que os itens listados, exatamente o valor de um posto de 24 horas. A conta do dissídio também considera esse posto. Tudo indica que ele está previsto e só faltou aparecer na lista.</li>
+<li>Qual é o preço de cada item da segurança completa? Dá para contratar só uma parte?</li>
+<li>A segurança completa tem 75 ou 79 câmeras? O resumo da proposta diz 75, e a lista detalhada soma 79.</li>
+<li>A parcela da segurança inclui manutenção? Os equipamentos ficam para o condomínio?</li>
 <li>Quando as parcelas da segurança terminarem, a taxa diminui?</li>
 <li>Qual é a estimativa mensal de água e energia das áreas comuns?</li>
 <li>Os R$&nbsp;16,00 por unidade do síndico profissional são mensais?</li>
